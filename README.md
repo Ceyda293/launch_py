@@ -35,4 +35,4 @@ rqt_graph
 
 ## rqt_graph Çıktısı
 
-[rqt_graph.png]
+![rqt_graph](rqt_graph.png)
